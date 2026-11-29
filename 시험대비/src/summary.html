@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>예비보고서 발표 요약본</title><style>{{css}}</style></head><body>
+
+<h1>예비보고서 발표 요약본 <span style="font-size:11pt;font-weight:600;color:#6b7280">실험 1~5 · 1조~7조</span></h1>
+<div class="sub">화학실험과 AI분석 · 기말 대비 — 이론 → 시약·기구 → 실험 과정(도식) 순서로 정리</div>
+
+<div class="toc">
+<div style="background:#2563eb"><b>실험 1</b>유리기구의 불확실성<br>1조 · 2조</div>
+<div style="background:#0d9488"><b>실험 2</b>아보가드로수의 결정<br>3조 · 4조</div>
+<div style="background:#ea580c"><b>실험 3</b>기체상수 R의 결정<br>5조</div>
+<div style="background:#7c3aed"><b>실험 4</b>pH 측정과 자연 지시약<br>6조</div>
+<div style="background:#e11d48"><b>실험 5</b>VSEPR 분자 구조<br>7조</div>
+</div>
+
+<div class="g2">
+<div class="card"><h4>이 요약본 보는 법</h4>
+<ul><li><span class="k">노란 형광</span> = 정의·수치·공식처럼 그대로 물어보기 좋은 것</li>
+<li><span class="r">빨간 글씨</span> = 헷갈리기 쉬운 것, 방향(↑↓)</li>
+<li>회색 식 상자 = 외워 둘 공식</li>
+<li>실험 과정은 ▶ 흐름도와 그림으로 정리</li></ul></div>
+<div class="card"><h4>전 실험 공통으로 나오는 것</h4>
+<ul><li><b>오차율(%)</b> = |이론값 − 측정값| ÷ 이론값 × 100</li>
+<li><b>시약표</b> 항목: 화학식 · 몰질량 · 녹는점(mp) · 끓는점(bp) · 밀도(d)</li>
+<li><b>증류수</b> H₂O · 18.015 g/mol · mp 0 ℃ · bp 100 ℃ · 0.9970 g/mL(25 ℃)</li>
+<li>눈금은 <b>눈높이를 메니스커스와 수평</b>으로 맞춰 읽는다</li></ul></div>
+</div>
+
+<h3 style="--c:#374151">한 장으로 보는 5개 실험</h3>
+<table style="--c:#374151;--bg:#f3f4f6">
+<tr><th>실험</th><th>무엇을 구하나</th><th>핵심 이론</th><th>핵심 식</th><th>주요 시약 · 기구</th></tr>
+<tr><td class="h">1 유리기구</td><td>기구별 정확도·정밀도</td><td>정확도/정밀도, 우연/계통오차, 유효숫자, TC/TD</td><td>V = m/ρ · s = √[Σ(x−x̄)²/(N−1)] · μ = x̄ ± ts/√N</td><td>증류수 · 저울, 피펫, 눈금실린더, 뷰렛</td></tr>
+<tr><td class="h">2 아보가드로수</td><td>N<sub>A</sub></td><td>양친매성, 단분자막, 표면장력, 수소결합</td><td>t = V/A · V₁ = (t/18)³ · N<sub>A</sub> = V<sub>m</sub>/V₁</td><td>스테아르산, n-헥세인, 송화가루 · 시계접시, 주사기</td></tr>
+<tr><td class="h">3 기체상수</td><td>R</td><td>보일·샤를·아보가드로 법칙, 돌턴 분압, 촉매</td><td>PV = nRT → R = PV/nT</td><td>KClO₃, MnO₂ · 시험관, 시약병, 나사클램프</td></tr>
+<tr><td class="h">4 pH</td><td>시료 10개의 pH</td><td>산·염기 정의, K<sub>w</sub>, K<sub>a</sub>, 완충, 지시약</td><td>pH = −log[H⁺] · pH + pOH = 14</td><td>HCl, NaOH, NH₄OH, 붉은 양배추 · pH 미터, 시험지</td></tr>
+<tr><td class="h">5 VSEPR</td><td>분자 16개의 3차원 구조</td><td>루이스 구조, 입체수, 혼성, 공명</td><td>입체수 = 결합 원자 수 + 비공유 전자쌍 수</td><td>분자모델 키트, 주기율표</td></tr>
+</table>
+
+<div class="warn"><b>참고</b> · 발표 자료에 조별로 표현이 다르거나 오타로 보이는 곳은 일반적인 내용으로 바로잡아 적고, 해당 위치에 따로 표시했다. 시험이 슬라이드 문장 그대로 나올 수도 있으니 표시된 곳은 원본 슬라이드도 한 번 확인할 것.</div>
+
+<!-- ================= 실험 1 ================= -->
+<section class="exp e1">
+<h2>실험 1. 유리기구의 불확실성 <small>1조 · 2조</small></h2>
+<div class="goal"><b>목적</b> · 저울과 유리기구(피펫·눈금실린더·뷰렛)의 올바른 사용법을 익히고, 반복 측정으로 <b>불확실성을 정량적으로 평가</b>한다. 정확도·정밀도, 우연오차·계통오차의 차이를 이해한다.</div>
+
+<h3>① 측정의 불확실성 · 정확도와 정밀도 <span class="star">★★★</span></h3>
+<p><span class="k">측정의 불확실성</span> = 측정값이 실제값 주변에서 어느 정도 달라질 수 있는지를 나타내는 범위. 원인: 환경 · 사람 · 방법 · 기구 · 반복 측정의 변동.</p>
+<div class="g2">
+<table>
+<tr><th></th><th>정확도 (Accuracy)</th><th>정밀도 (Precision)</th></tr>
+<tr><td class="h">의미</td><td>측정값이 <b>참값</b>에 가까운 정도</td><td>반복 측정값들이 <b>서로</b> 가까운 정도</td></tr>
+<tr><td class="h">평가</td><td><span class="k">오차율(%)</span></td><td><span class="k">표준편차 · 상대표준편차(RSD)</span></td></tr>
+<tr><td class="h">관련 오차</td><td><span class="r">계통오차</span></td><td><span class="r">우연오차</span></td></tr>
+<tr><td class="h">이 실험</td><td>평균 부피가 2.00 / 5.00 / 10.00 mL에 가까운가</td><td>표준편차가 얼마나 작은가</td></tr>
+</table>
+<div class="fig">{{fig:targets}}<div class="cap">빨간 점 = 참값, 파란 점 = 측정값</div></div>
+</div>
+<table>
+<tr><th></th><th>우연오차 (Random error)</th><th>계통오차 (Systematic error)</th></tr>
+<tr><td class="h">특징</td><td>매번 크기와 방향이 달라짐 (불규칙, 예측 불가)</td><td>한 방향으로 반복되어 값을 치우치게 함</td></tr>
+<tr><td class="h">원인 예</td><td>메니스커스 읽기 차이, 액적 크기 차이, 온도·습도 변화, 조작 차이</td><td>저울 영점 불량, 기구 보정 불량, 잘못된 눈금, 항상 같은 시차로 읽기</td></tr>
+<tr><td class="h">영향</td><td>정밀도 ↓</td><td>정확도 ↓</td></tr>
+<tr><td class="h">해결</td><td><span class="k">측정 횟수(N)를 늘려 평균</span></td><td><span class="k">기구 재검정(보정) · 다른 기구로 반복 실험</span></td></tr>
+</table>
+
+<h3>② 통계 처리 <span class="star">★★★</span></h3>
+<div class="g2">
+<div>
+<div class="f">s = √[ Σ(xᵢ − x̄)² / (N − 1) ]</div>
+<div class="f">RSD = s / x̄ × 100 (%)</div>
+<div class="f">신뢰한계 μ = x̄ ± t·s / √N</div>
+</div>
+<div>
+<ul>
+<li>편차를 그냥 더하면 +와 −가 상쇄 → <b>제곱</b>해서 더한다</li>
+<li>반복 측정값(표본)은 N이 아니라 <span class="k">N − 1</span>로 나눈다</li>
+<li>s가 작을수록 평균 주변에 모여 있음(변동 작음)</li>
+<li>N이 커질수록 <span class="k">t 값은 작아진다</span> → 신뢰구간이 좁아짐</li>
+<li>이상치는 측정·기록 실수가 분명할 때만 제외</li>
+<li>예) 68, 69, 70, 71, 72 → 평균 70, 편차² 합 10 → s = √(10/4) ≈ <b>1.58</b></li>
+</ul>
+</div>
+</div>
+
+<h3>③ 유효숫자 <span class="star">★★★</span></h3>
+<p><span class="k">유효숫자</span> = 확실하게 알 수 있는 모든 자리 + <b>불확실한 첫 번째 자리</b>까지 포함한 숫자.</p>
+<div class="g2">
+<table>
+<tr><th>세는 규칙</th><th>예</th><th>개수</th></tr>
+<tr><td>0이 아닌 숫자는 모두 유효</td><td class="c">123.4</td><td class="c">4</td></tr>
+<tr><td>숫자 사이의 0은 유효</td><td class="c">1.005</td><td class="c">4</td></tr>
+<tr><td>앞쪽 0(자릿수 표시)은 무효</td><td class="c">0.0025</td><td class="c">2</td></tr>
+<tr><td rowspan="2">뒤쪽 0은 소수점이 있을 때만 유효</td><td class="c">1200</td><td class="c">2</td></tr>
+<tr><td class="c">1.200 / 100.</td><td class="c">4 / 3</td></tr>
+<tr><td>완전수(개수 등)는 무한</td><td class="c">사과 54개</td><td class="c">∞</td></tr>
+</table>
+<table>
+<tr><th>연산</th><th>기준</th><th>예</th></tr>
+<tr><td class="h">덧셈·뺄셈</td><td><b>소수점 이하 자릿수</b>가 가장 적은 값</td><td>12.11 + 18.0 + 1.013 = 31.123 → <b>31.1</b></td></tr>
+<tr><td class="h">곱셈·나눗셈</td><td><b>유효숫자 개수</b>가 가장 적은 값</td><td>4.56 × 1.4 = 6.384 → <b>6.4</b></td></tr>
+<tr><td class="h">로그</td><td>원래 수의 유효숫자 개수 = 결과의 소수점 이하 자릿수</td><td>log(2.34) = <b>0.369</b></td></tr>
+<tr><td class="h">역로그</td><td>지수의 소수점 이하 자릿수 = 결과의 유효숫자 개수</td><td>10<sup>2.35</sup> = <b>2.2 × 10²</b></td></tr>
+</table>
+</div>
+<p class="small">· 혼합 계산: 중간값은 반올림하지 않고 여분의 자릿수를 유지 → <b>최종 결과에서만</b> 반올림 (5 미만 버림, 5 이상 올림). 예) 9.74 × 0.12 / 1.28 = 0.913… → 0.91 · 지수 표기: 200,000 = 2.0 × 10⁵</p>
+
+<h3>④ 눈금 읽기 · TC/TD · 밀도 환산 <span class="star">★★</span></h3>
+<div class="g21">
+<div>
+<table>
+<tr><th></th><th>TC (To Contain)</th><th>TD (To Deliver)</th></tr>
+<tr><td class="h">의미</td><td>기구 <b>안에 담긴</b> 액체의 양</td><td>다른 용기로 <b>옮기는</b> 액체의 양</td></tr>
+<tr><td class="h">기구</td><td>눈금실린더, 눈금(부피)플라스크</td><td>피펫, 뷰렛</td></tr>
+</table>
+<p><span class="k">메니스커스</span> = 액체와 유리벽의 상호작용(표면장력)으로 생기는 액체 표면의 굴곡. 눈금은 <b>최소 눈금의 1/10</b>까지 추정해 읽는다.</p>
+<p><b>왜 밀도가 필요한가</b> — 옮긴 물의 <b>질량</b>을 저울로 재고, 그 온도의 물의 밀도로 <b>실제 부피</b>를 환산해 표시 부피와 비교한다.</p>
+<div class="f">V(실제 부피) = m(물의 질량) ÷ ρ(그 온도의 물의 밀도)</div>
+<p class="small">예) 25 ℃(ρ = 0.9970479 g/mL)에서 9.95 g → 9.95 ÷ 0.9970479 ≈ <b>9.98 mL</b>. 온도에 따라 밀도가 달라지므로 <b>수온 측정</b>이 필요하다.</p>
+</div>
+<div class="fig">{{fig:meniscus}}<div class="cap">눈높이를 수평으로 → 시차 오차 방지</div></div>
+</div>
+
+<h3>⑤ 기구 <span class="star">★★★</span></h3>
+<div class="g21">
+<table>
+<tr><th>기구</th><th>용도 · 특징</th></tr>
+<tr><td class="h">전자저울</td><td>질량 측정. <b>수평(수포를 원 안에) → 전원·안정 → ZERO(영점) → TARE(용기 무게 0) → 측정</b></td></tr>
+<tr><td class="h">눈금실린더</td><td>부피를 간편하게 측정(<b>TC</b>). 피펫·뷰렛보다 정밀도 낮음. 평평한 곳에 수직, 가열 금지</td></tr>
+<tr><td class="h">피펫</td><td>정확한 양을 <b>옮김(TD)</b>. <b>부피피펫(홀피펫)</b>: 표시선 1개, 정해진 일정량 / <b>눈금피펫(메스피펫)</b>: 원하는 양 / 점적 피펫: 한 방울씩 / 마이크로 피펫: μL 단위</td></tr>
+<tr><td class="h">피펫 필러</td><td>액체를 안전하게 흡입·배출. <b>입으로 빨지 않는다</b>, 뒤집지 않는다</td></tr>
+<tr><td class="h">뷰렛</td><td>적정에서 <b>방울 단위</b>로 주입(<b>TD</b>). <b>스톱콕</b>으로 유속 조절. 옮긴 부피 = <span class="k">나중 눈금 − 처음 눈금</span></td></tr>
+<tr><td class="h">뷰렛 클램프</td><td>뷰렛을 스탠드에 <b>수직</b>으로 고정</td></tr>
+<tr><td class="h">비커(100 mL)</td><td>혼합·이동·보관. 정확한 부피 측정에는 부적합</td></tr>
+<tr><td class="h">온도계</td><td>수온 측정 → 물의 밀도 결정</td></tr>
+</table>
+<div class="fig">{{fig:filler}}<div class="cap">A로 공기를 빼고 → S로 올리고 → E로 배출</div></div>
+</div>
+<div class="warn"><b>슬라이드 확인</b> · 2조 「뷰렛과 피펫 비교」 표의 '부피 조절' 칸은 두 칸이 뒤바뀐 것으로 보인다. 일반적으로 <b>뷰렛 = 임의의 양을 방울 단위로 조절</b>, <b>피펫 = 일정량을 옮김</b>, 공통점 = TD 방식의 정밀 부피 측정 기구.</div>
+
+<h3>⑥ 시약: 증류수 <span class="star">★★</span></h3>
+<div class="g2">
+<div>
+<table class="c">
+<tr><th>화학식</th><th>몰질량</th><th>mp</th><th>bp</th><th>밀도(25 ℃)</th><th>pH</th><th>증기압(25 ℃)</th></tr>
+<tr><td>H₂O</td><td>18.015 g/mol</td><td>0 ℃</td><td>100 ℃</td><td>0.9970 g/mL</td><td>7</td><td>23.8 mmHg</td></tr>
+</table>
+<p><b>역할</b>: 정확한 농도의 용액 제조 · 불순물 영향 최소화 · 기구 최종 세척<br><b>일반 용수와의 차이</b>: 수돗물에는 염소·미네랄·이온이 있음 → 증류수는 이온이 제거되어 <span class="k">전기전도도가 낮다</span></p>
+</div>
+<div>
+<table>
+<tr><th>제조 횟수</th><th>특징</th><th>용도</th></tr>
+<tr><td class="h">1차 증류수</td><td>1회 증류</td><td>기구 세척, 일반 실험, 용매</td></tr>
+<tr><td class="h">2차 증류수</td><td>한 번 더 증류, 이온·미생물 ↓</td><td>정량분석, 생물 실험, 시약 제조</td></tr>
+<tr><td class="h">3차(초순수)</td><td>미량 이온·유기물까지 제거</td><td>HPLC/GC, 세포 배양, DNA/RNA</td></tr>
+</table>
+<p class="small">ASTM 등급(전기저항): <b>Type I</b> 초순수 10 MΩ·cm 이상 &gt; <b>Type II</b> 정제수 2.0~10 &gt; <b>Type III</b> 일반용수 0.1~2.0 (순도가 높을수록 저항이 크다)</p>
+</div>
+</div>
+
+<h3>⑦ 실험 과정</h3>
+<div class="flow"><div class="s"><i>A. 무게 측정</i>저울 정보 기록 → 수평 → 영점 → 빈 비커 → 물 넣고 측정</div><div class="s"><i>B. 피펫</i>2.00 / 5.00 / 10.00 mL를 비커로 옮겨 질량 측정</div><div class="s"><i>C. 눈금실린더</i>같은 부피를 취해 옮긴 뒤 질량 측정</div><div class="s"><i>D. 뷰렛</i>공기방울 제거 → 처음 눈금 → 옮김 → 나중 눈금 → 질량</div></div>
+<div class="flow"><div class="s"><i>공통 ①</i>각 부피 <b>3회 반복</b></div><div class="s"><i>공통 ②</i><b>수온</b> 측정 → 밀도표</div><div class="s"><i>공통 ③</i>V = m/ρ로 실제 부피 환산</div><div class="s"><i>공통 ④</i>평균 · 표준편차 · RSD · 신뢰한계</div><div class="s"><i>공통 ⑤</i>허용오차(KS)와 비교, 기구끼리 비교</div></div>
+<div class="card t"><h4>주의사항</h4>
+<div class="g2"><ul>
+<li>피펫 끝을 용액에 충분히 담가 <b>기포</b>가 들어가지 않게, 필러는 뒤집지 않기</li>
+<li>피펫·뷰렛 끝에 맺힌 방울은 비커 벽에 대어 제거</li>
+<li>사용 중인 피펫을 비커에 꽂아 두지 않기</li>
+</ul><ul>
+<li>뷰렛: <b>수직 고정</b>, 콕 아래 <b>공기방울 제거</b>, 종말점 부근은 한 방울씩, 사용 후 즉시 세척</li>
+<li>저울: 문을 닫고(기류·진동), 최대 용량 초과 금지, 흘린 시약은 즉시 제거(부식)</li>
+</ul></div></div>
+</section>
+
+<!-- ================= 실험 2 ================= -->
+<section class="exp e2">
+<h2>실험 2. 아보가드로수의 결정 <small>3조 · 4조</small></h2>
+<div class="goal"><b>목적</b> · 양친매성 분자인 <b>스테아르산</b>이 물 표면에 만드는 <b>단분자막</b>을 이용해 탄소 원자 하나의 크기를 구하고, 탄소 1 mol의 부피와 비교해 <b>아보가드로수</b>를 구한 뒤 문헌값과 비교한다.</div>
+
+<h3>① 아보가드로수 <span class="star">★★★</span></h3>
+<div class="g2">
+<div>
+<div class="f">N<sub>A</sub> = 6.02214076 × 10²³ mol⁻¹</div>
+<ul><li>1 mol에 들어 있는 입자의 수 (SI에서 물질량의 단위 mol의 기준)</li>
+<li><span class="k">질량수 12인 탄소(¹²C) 12 g</span>에 들어 있는 원자의 개수</li>
+<li><b>몰이 필요한 이유</b>: 원자·분자는 너무 작고 많아 직접 셀 수 없음 → 입자 수를 질량·부피 같은 측정값과 연결</li></ul>
+</div>
+<div>
+<table>
+<tr><th>연도</th><th>인물</th><th>내용</th></tr>
+<tr><td class="c">1811</td><td class="h">아메데오 아보가드로</td><td>분자 가설 제안 (부피 ∝ 입자 수)</td></tr>
+<tr><td class="c">1865</td><td class="h">요제프 로슈미트</td><td>입자 수를 최초로 계산</td></tr>
+<tr><td class="c">1909</td><td class="h">장 바티스트 페랭</td><td>'아보가드로수'라고 최초 명명</td></tr>
+</table>
+<p><b>N<sub>A</sub>를 구하는 방법</b>: 라듐의 α붕괴(헬륨 생성량, 가이거 계수기) · 밀리컨의 기름방울 실험(+패러데이 상수) · X선 회절(결정격자) · 브라운 운동 관찰 · <span class="k">단분자막(이번 실험)</span></p>
+</div>
+</div>
+
+<h3>② 물의 성질 → 단분자막이 생기는 이유 <span class="star">★★★</span></h3>
+<div class="flow"><div class="s"><i>굽은 구조</i>H–O–H 약 <b>104.5°</b>, 직선이 아님</div><div class="s"><i>극성 분자</i>O: δ− / H: δ+<br>쌍극자가 상쇄되지 않음</div><div class="s"><i>수소결합</i>한 분자의 H ··· 다른 분자의 O<br>(분자 <b>사이</b>의 인력)</div><div class="s"><i>표면장력</i>표면 분자가 안쪽으로 당겨짐<br>→ 표면적을 줄이려는 성질 (N/m)</div></div>
+<div class="g2">
+<table>
+<tr><th>용어</th><th>뜻</th></tr>
+<tr><td class="h">친수성</td><td>물과 친화력이 높아 잘 상호작용 (극성 부분)</td></tr>
+<tr><td class="h">소수성</td><td>물과 잘 섞이지 않음 (비극성 탄화수소 사슬)</td></tr>
+<tr><td class="h">양친매성</td><td>한 분자에 친수성 + 소수성 부분이 함께 존재<br>예) 스테아르산, 계면활성제, 인지질</td></tr>
+</table>
+<div class="fig">{{fig:stearic}}</div>
+</div>
+<div class="g2">
+<div class="fig">{{fig:monolayer}}<div class="cap">단분자막 = 한 분자 두께로 배열된 막</div></div>
+<div>
+<p><b>형성 과정</b>: 용액 한 방울 → 물 위에 퍼짐 → <b>헥세인 증발</b> → 스테아르산만 남아 단분자막 형성</p>
+<ul>
+<li><b>n-헥세인을 쓰는 이유</b>: <span class="k">비극성 용매</span>라 스테아르산을 녹이고, <span class="k">휘발성</span>이 커서 물 위에서 빨리 증발</li>
+<li><b>송화가루를 쓰는 이유</b>: 막은 투명해서 안 보임 → 스테아르산이 가루를 밀어내 <span class="k">경계(지름 D)</span>를 보여 줌. 너무 많거나 적으면 경계가 흐려짐</li>
+<li><b>과량의 스테아르산</b>: 여러 층으로 겹침 → 두께 t <span class="r">과대</span> → N<sub>A</sub> <span class="r">작게</span> 계산</li>
+<li><b>주사기 보정</b>: 1.00 mL의 방울 수 n을 3회 이상 세어 평균, 주사기는 <b>수직</b></li>
+</ul>
+</div>
+</div>
+
+<h3>③ 계산 흐름 <span class="star">★★★</span></h3>
+<div class="flow"><div class="s"><i>한 방울 부피</i>V<sub>drop</sub> = 1.00 mL / n</div><div class="s"><i>스테아르산 질량</i>m = C × V<sub>drop</sub><br>(C = m₀ / 100 mL)</div><div class="s"><i>스테아르산 부피</i>V = m / ρ<br>(ρ = 0.941 g/mL)</div><div class="s"><i>막의 넓이</i>A = π(D/2)²</div><div class="s"><i>막의 두께</i>t = V / A</div></div>
+<div class="flow"><div class="s"><i>탄소 1개 길이</i>d = t / 18</div><div class="s"><i>탄소 1개 부피</i>V₁ = d³ = (t/18)³<br>(정육면체로 가정)</div><div class="s"><i>탄소 1 mol 부피</i>V<sub>m</sub> = M<sub>C</sub> / ρ<sub>다이아몬드</sub><br>= 12.011 / 3.51 = <b>3.42 cm³/mol</b></div><div class="s"><i>아보가드로수</i><b>N<sub>A</sub> = V<sub>m</sub> / V₁</b></div><div class="s"><i>오차율</i>|이론 − 측정| / 이론 × 100</div></div>
+<div class="g2">
+<div class="card t"><h4>계산에 깔린 가정</h4><ul>
+<li>스테아르산이 수면에 <b>수직으로 조밀하게 한 층</b> 배열 → 막 두께 t = 분자 1개의 길이</li>
+<li>탄소 18개가 길이에 똑같이 기여 (일렬로 연결)</li>
+<li>탄소 원자를 <b>정육면체</b>로 단순화</li>
+<li>묽은 용액과 순수 헥세인의 방울 부피가 같다</li>
+<li>밀도는 용액이 아닌 <b>순수 스테아르산</b>의 값을 사용</li></ul></div>
+<div class="card t"><h4>자주 묻는 포인트</h4><ul>
+<li>타원형이면 A = πD₁D₂/4 (직교하는 장·단축)</li>
+<li>지름 오차가 치명적: <span class="k">N<sub>A</sub> ∝ D⁶</span> (A ∝ D², t ∝ 1/D², V₁ ∝ 1/D⁶)</li>
+<li>단위 통일: <b>1 mL = 1 cm³</b></li>
+<li>3조 문제 제기: 18로 나누는 것은 탄소가 <b>일렬(직선)</b>일 때만 맞다. 실제 사슬은 지그재그이므로 <b>15로 나누는 편이 더 맞지 않을까?</b> → d = t/15, V₁ = (t/15)³</li></ul></div>
+</div>
+
+<h3>④ 시약 · 기구 <span class="star">★★★</span></h3>
+<table>
+<tr><th>시약</th><th>화학식</th><th>몰질량 (g/mol)</th><th>mp (℃)</th><th>bp (℃)</th><th>밀도 (g/mL, 20 ℃)</th><th>역할</th></tr>
+<tr><td class="h">스테아르산 (Stearic acid)</td><td class="c">C₁₈H₃₆O₂</td><td class="c">284.48</td><td class="c">71</td><td class="c">361</td><td class="c">0.941</td><td>단분자막을 만드는 핵심 물질(양친매성)</td></tr>
+<tr><td class="h">n-헥세인 (n-Hexane)</td><td class="c">C₆H₁₄</td><td class="c">86 (86.18)</td><td class="c">−95</td><td class="c">69</td><td class="c">0.6594</td><td>스테아르산을 녹이고 빨리 증발하는 휘발성·비극성 용매 / 주사기 세척·보정</td></tr>
+<tr><td class="h">송화가루 (Pine pollen)</td><td class="c">혼합물</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td class="c">–</td><td>단분자막의 경계를 보여 주는 지시 역할. 천연 혼합물이라 고유 물성값 없음</td></tr>
+<tr><td class="h">증류수 (D.W.)</td><td class="c">H₂O</td><td class="c">18.015</td><td class="c">0</td><td class="c">100</td><td class="c">0.99820</td><td>강한 표면장력으로 막을 지탱하는 극성 바탕면</td></tr>
+</table>
+<p><b>기구</b> — <b>시계접시</b>: 증류수를 담아 수면을 만들고 관찰 · <b>1 mL 주사기</b>: 용액을 한 방울씩 떨어뜨림, 보정 · <b>비커(2개)</b>: 주사기 보정 때 액체를 받음 · <b>100 mL 용량 플라스크</b>: 스테아르산을 헥세인에 녹여 정확히 100 mL로 · <b>눈금자</b>: 지름 D 측정 · <b>시약 주걱</b>: 송화가루 운반</p>
+
+<h3>⑤ 실험 과정</h3>
+<div class="flow"><div class="s"><i>1. 주사기 보정</i>헥세인으로 2~3회 세척 → 1 mL의 방울 수 측정</div><div class="s"><i>2. 용액 제조</i>스테아르산 0.01~0.02 g + 헥세인 → 100 mL</div><div class="s"><i>3. 수면 준비</i>깨끗한 시계접시에 증류수 → 송화가루를 적당량</div><div class="s"><i>4. 한 방울</i>용액 한 방울을 중앙에 떨어뜨림</div><div class="s"><i>5. 지름 측정</i>약 <b>15초</b> 뒤 D 측정, 3~4회 반복해 평균</div><div class="s"><i>6. 계산</i>t → V₁ → N<sub>A</sub> → 오차율</div></div>
+<div class="card t"><h4>주의사항</h4><div class="g2"><ul>
+<li>시계접시를 <b>맨손으로 만지지 않기</b>, 비눗물이 남지 않게 헹굼 (손기름·세제 → 표면장력 변화)</li>
+<li>송화가루는 <b>적당량</b> (너무 많거나 적으면 원형 막이 안 생김)</li></ul><ul>
+<li>헥세인은 <b>인화성·휘발성</b> → 화기 엄금, 환기, 용액은 <b>항상 마개</b> (증발하면 농도 변화)</li>
+<li>주사기는 <b>수직</b>으로 (기울이면 방울 크기가 달라짐)</li></ul></div></div>
+</section>
+
+<!-- ================= 실험 3 ================= -->
+<section class="exp e3">
+<h2>실험 3. 기체상수 R의 결정 <small>5조</small></h2>
+<div class="goal"><b>목적</b> · 이상기체 상태방정식을 이용해 <b>산소 기체의 몰부피</b>를 측정하고, 이를 통해 <b>기체상수 R</b>을 실험적으로 결정한다.</div>
+
+<h3>① 이상기체와 실제기체 <span class="star">★★★</span></h3>
+<table>
+<tr><th></th><th>이상기체 (Ideal gas)</th><th>실제기체 (Real gas)</th></tr>
+<tr><td class="h">분자의 부피</td><td>없다고 가정</td><td>있다</td></tr>
+<tr><td class="h">인력·반발력</td><td>작용하지 않는다고 가정</td><td>작용한다</td></tr>
+<tr><td class="h">상태방정식</td><td>어떤 조건에서도 잘 맞음</td><td>정확히 따르지 않음</td></tr>
+<tr><td class="h">조건</td><td colspan="2">실제기체가 이상기체처럼 행동하는 조건 = <span class="k">고온 · 저압</span> (반대로 <span class="r">저온 · 고압</span>에서는 크게 벗어남)</td></tr>
+</table>
+
+<h3>② 기체 법칙 <span class="star">★★★</span></h3>
+<table>
+<tr><th>법칙</th><th>일정한 것</th><th>관계</th><th>식</th></tr>
+<tr><td class="h">보일</td><td class="c">온도 (몰수)</td><td>압력과 부피는 <b>반비례</b></td><td class="c">PV = k · P₁V₁ = P₂V₂</td></tr>
+<tr><td class="h">샤를</td><td class="c">압력 (몰수)</td><td>부피와 (절대)온도는 <b>비례</b></td><td class="c">V/T = k · V₁/T₁ = V₂/T₂</td></tr>
+<tr><td class="h">아보가드로</td><td class="c">온도 · 압력</td><td>부피는 몰수에 <b>정비례</b></td><td class="c">V/n = k</td></tr>
+<tr><td class="h">게이뤼삭</td><td class="c">질량 · 부피</td><td>압력은 절대온도에 <b>비례</b></td><td class="c">P/T = k</td></tr>
+<tr><td class="h">돌턴의 분압</td><td class="c">–</td><td>혼합 기체의 전체 압력 = 각 기체의 <b>부분압력의 합</b></td><td class="c">P<sub>전체</sub> = P₁ + P₂ + P₃ + … (Pᵢ = nᵢRT/V)</td></tr>
+</table>
+<div class="g2">
+<div>
+<div class="f">보일 + 샤를 + 아보가드로 → PV = nRT</div>
+<div class="f">R = PV/nT = (1 atm × 22.4 L) / (1 mol × 273 K) ≈ 0.08206 atm·L/mol·K</div>
+<p class="small">0 ℃, 1 atm에서 기체 1 mol은 종류와 무관하게 <b>22.4 L</b> (아보가드로의 법칙)</p>
+</div>
+<div>
+<p><b>기체의 몰질량</b> (n = m / MW, 밀도 d = m/V를 대입)</p>
+<div class="f">P = dRT / MW → MW = dRT / P</div>
+<p class="small">n = 기체의 질량 ÷ 몰질량 → P = nRT/V = (m/MW)RT/V = dRT/MW</p>
+</div>
+</div>
+
+<h3>③ 촉매 · 반응식 · 기체 포집 <span class="star">★★★</span></h3>
+<div class="g21">
+<div>
+<p><span class="k">촉매</span> = 자신은 소모되지 않으면서 <b>활성화 에너지</b>를 낮추거나 높여 <b>반응 속도</b>에 관여하는 물질. <b>정촉매</b>(E<sub>a</sub> ↓, 빨라짐) / <b>부촉매</b>(E<sub>a</sub> ↑, 느려짐)</p>
+<div class="f">2KClO₃(s) → 2KCl(s) + 3O₂(g) &nbsp;&nbsp;(MnO₂ 촉매, 가열)</div>
+<p class="small">MnO₂는 반응 전후에 그대로 남는다(촉매). 줄어든 질량 = 발생한 O₂의 질량.</p>
+<table>
+<tr><th>포집법</th><th>기체의 성질</th><th>특징</th></tr>
+<tr><td class="h">하방 치환</td><td>공기보다 <b>무겁고</b> 물에 잘 녹음</td><td>모이는 것이 안 보임(정확성 ↓)</td></tr>
+<tr><td class="h">상방 치환</td><td>공기보다 <b>가볍고</b> 물에 잘 녹음</td><td>모이는 것이 안 보임(정확성 ↓)</td></tr>
+<tr><td class="h">수상 치환</td><td><b>물에 녹지 않는</b> 기체</td><td>모이는 것이 보임 → <span class="k">O₂ 포집에 사용</span></td></tr>
+</table>
+</div>
+<div class="fig">{{fig:energy}}<div class="cap">촉매와 활성화 에너지</div></div>
+</div>
+
+<h3>④ 시약 · 기구 <span class="star">★★★</span></h3>
+<div class="g2">
+<div>
+<table class="c">
+<tr><th>시약</th><th>화학식</th><th>밀도<br>(g/cm³)</th><th>분자량<br>(g/mol)</th><th>mp (℃)</th><th>bp (℃)</th></tr>
+<tr><td class="h">염소산칼륨<br>Potassium chlorate</td><td>KClO₃</td><td>2.34</td><td>122.55</td><td>356</td><td>400</td></tr>
+<tr><td class="h">이산화망가니즈<br>Manganese dioxide</td><td>MnO₂</td><td>5.026</td><td>86.94</td><td>535</td><td>–</td></tr>
+</table>
+<p class="small">KClO₃ = 가열하면 분해되어 O₂를 내는 반응물 / MnO₂ = 촉매(검은 가루)</p>
+</div>
+<table>
+<tr><th>기구</th><th>용도</th></tr>
+<tr><td class="h">시약병(광구병)</td><td>물을 채워 두는 병 (기체가 물을 밀어냄)</td></tr>
+<tr><td class="h">고무마개 · 유리관</td><td>밀폐 / 기체와 물이 이동하는 통로</td></tr>
+<tr><td class="h">고무관(2개)</td><td>기체·물 이동 통로</td></tr>
+<tr><td class="h">파라필름</td><td>연결부의 <b>기체 누출 방지</b></td></tr>
+<tr><td class="h">스탠드 · 클램프</td><td>시험관 고정·지지</td></tr>
+<tr><td class="h">나사클램프</td><td>고무관을 조여 <b>물의 흐름을 열고 닫음</b></td></tr>
+<tr><td class="h">알코올램프</td><td>가열</td></tr>
+<tr><td class="h">매스실린더 · 온도계 · 비커</td><td>밀려나온 물의 부피 / 물의 온도 / 물을 받음</td></tr>
+</table>
+</div>
+<p class="small">※ 슬라이드에는 나사클램프가 "스탠드에 부착하여 기구를 고정"하는 기구로 적혀 있으나, 실험 과정에서는 <b>고무관을 열고 잠그는 용도</b>로 쓰인다.</p>
+
+<h3>⑤ 실험 장치와 과정</h3>
+<div class="g2" style="grid-template-columns:1.15fr 1fr">
+<div class="fig">{{fig:apparatus}}<div class="cap">발생한 O₂가 시약병의 물을 비커로 밀어낸다 → 밀려나온 물의 부피 = O₂의 부피</div></div>
+<div>
+<ol>
+<li>KClO₃ 약 <b>2 g</b> + MnO₂ <b>0.5 g</b>을 시험관에 넣고 <b>전체 무게</b>를 정확히 측정</li>
+<li>시약병에 물을 거의 가득, 비커에 물 약간. 마개·연결부는 <b>파라필름</b>으로 밀봉</li>
+<li>나사클램프를 연 상태에서 비커 쪽 고무관에 <b>물을 채운다</b></li>
+<li>시험관을 약 <b>30°</b> 기울여 고정하고 고무관 연결</li>
+<li>나사클램프를 열어 <b>압력 평형</b>을 맞춘다 → 잠그고 비커의 물을 버린 뒤 → 다시 연다</li>
+<li>알코올램프로 <b>서서히</b> 가열</li>
+<li>물이 더 나오지 않거나 <b>역류</b>하기 시작하면 가열 중단</li>
+<li>비커 속 물의 부피, 식힌 시험관의 무게, <b>물의 온도</b>, <b>대기압</b>(휴대폰 앱) 측정</li>
+</ol>
+</div>
+</div>
+<div class="g2">
+<div class="card t"><h4>R 계산 <span class="star">★★★</span></h4>
+<div class="f" style="background:#fff">R = PV / nT</div>
+<ul>
+<li><b>n</b> = (가열 전 − 가열 후 시험관 질량) ÷ 32.00 g/mol</li>
+<li><b>V</b> = 비커로 밀려나온 물의 부피 (L)</li>
+<li><b>T</b> = 물의 온도 + 273.15 (K)</li>
+<li><b>P</b> = 대기압. 수상 포집이므로 돌턴의 법칙에 따라 <span class="k">P(O₂) = 대기압 − 수증기압</span> · 760 mmHg = 1 atm</li>
+</ul></div>
+<div class="card t"><h4>주의사항</h4><ul>
+<li>기체가 새지 않게 파라필름으로 <b>완벽하게</b> 막는다 (느슨하면 터질 우려, 새면 V ↓ → R ↓)</li>
+<li>가열 중 장치를 만질 때 <b>화상</b> 주의</li>
+<li>온도계는 용액 안에 넣되 <b>바닥·벽에 닿지 않게</b></li>
+<li>사용한 용액은 폐액통에, 실험대 정리</li></ul></div>
+</div>
+</section>
+
+<!-- ================= 실험 4 ================= -->
+<section class="exp e4 pb">
+<h2>실험 4. 물질의 pH 측정과 자연 지시약의 제조 <small>6조</small></h2>
+<div class="goal"><b>목적</b> · 주변 물질(시료 10개)의 pH를 <b>pH 시험지 · pH 미터 · 붉은 양배추 지시약</b> 세 가지 방법으로 측정해 산성·중성·염기성으로 분류하고, 세 방법의 정확도와 편의성을 비교한다.</div>
+
+<h3>① 산과 염기의 정의 <span class="star">★★★</span></h3>
+<div class="g2">
+<table>
+<tr><th>정의</th><th>산</th><th>염기</th></tr>
+<tr><td class="h">아레니우스</td><td>물에 녹아 <b>H⁺</b>를 내놓음</td><td>물에 녹아 <b>OH⁻</b>를 내놓음</td></tr>
+<tr><td class="h">브뢴스테드–로우리</td><td>H⁺ <b>주개</b></td><td>H⁺ <b>받개</b></td></tr>
+</table>
+<div>
+<div class="f">NH₃ + H₂O ⇌ NH₄⁺ + OH⁻</div>
+<p class="small">NH₃는 OH⁻가 없지만 H⁺를 받아 OH⁻를 만들어 내므로 <b>염기</b>, 이때 H₂O는 H⁺를 주므로 <b>산</b>.</p>
+</div>
+</div>
+<p><span class="k">전해질</span> = 물에서 이온으로 쪼개져 전류가 흐르는 물질. <b>강전해질</b>(강산·강염기) = 거의 100 % 이온화 — HCl 100개 → H⁺ 100 + Cl⁻ 100 / <b>약산</b> = 일부만 이온화, 대부분 분자로 남음(평형) — CH₃COOH</p>
+
+<h3>② pH · K<sub>w</sub> · 산염기의 세기 <span class="star">★★★</span></h3>
+<div class="g3">
+<div><div class="f">pH = −log[H⁺]</div><div class="f">K<sub>w</sub> = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴</div><div class="f">pH + pOH = 14</div></div>
+<div><div class="f">HA ⇌ H⁺ + A⁻<br>K<sub>a</sub> = [H⁺][A⁻] / [HA]</div><div class="f">B + H₂O ⇌ BH⁺ + OH⁻<br>K<sub>b</sub> = [BH⁺][OH⁻] / [B]</div></div>
+<div><ul>
+<li><span class="k">pK<sub>a</sub>가 작을수록 강한 산</span></li>
+<li>K<sub>w</sub> 값은 <b>25 ℃</b> 기준 · 켤레 쌍: K<sub>a</sub> · K<sub>b</sub> = K<sub>w</sub></li>
+<li>pH 1 차이 = [H⁺] <b>10배</b></li>
+<li>순수한 물의 pH는 <b>온도에 따라 변함</b> (0 ℃ 7.47, 50 ℃ 6.63)</li>
+<li>약산 근사: x ≪ C(5 % 이내)이면 [H⁺] ≈ √(K<sub>a</sub>·C)</li></ul></div>
+</div>
+<div class="fig">{{fig:phscale}}</div>
+<table class="c">
+<tr><th>용액</th><th>종류</th><th>계산</th><th>pH</th></tr>
+<tr><td>0.1 M HCl</td><td>강산</td><td>[H⁺] = 0.1 M</td><td><b>1.0</b></td></tr>
+<tr><td>0.1 M NaOH</td><td>강염기</td><td>[OH⁻] = 0.1 M → pOH = 1</td><td><b>13.0</b></td></tr>
+<tr><td>식초 (아세트산 약 0.8 M 가정)</td><td>약산</td><td>[H⁺] ≈ √(1.8 × 10⁻⁵ × 0.8) ≈ 3.8 × 10⁻³ M</td><td><b>2.4</b></td></tr>
+<tr><td>0.1 M NH₃</td><td>약염기</td><td>[OH⁻] ≈ √(1.8 × 10⁻⁵ × 0.1) ≈ 1.3 × 10⁻³ M</td><td><b>11.1</b></td></tr>
+</table>
+
+<h3>③ 중화 반응과 완충 용액 <span class="star">★★</span></h3>
+<div class="g2">
+<table>
+<tr><th>종류</th><th>HCl + NaOH의 예</th></tr>
+<tr><td class="h">분자 반응식</td><td>HCl(aq) + NaOH(aq) → H₂O(l) + NaCl(aq)</td></tr>
+<tr><td class="h">완전한 이온 반응식</td><td>H⁺ + Cl⁻ + Na⁺ + OH⁻ → H₂O + Na⁺ + Cl⁻</td></tr>
+<tr><td class="h">알짜 이온 반응식</td><td><span class="k">H⁺(aq) + OH⁻(aq) → H₂O(l)</span></td></tr>
+</table>
+<div>
+<ul><li><b>구경꾼 이온</b>: 반응에 직접 참여하지 않는 이온(Na⁺, Cl⁻) → 알짜식에서 뺀다</li>
+<li><b>염(salt)</b>: 산의 음이온 + 염기의 양이온 (NaCl, KNO₃)</li>
+<li><b>완충 용액</b>: 약산과 그 짝염기를 함께 포함, 유효 범위 <span class="k">pK<sub>a</sub> ± 1</span></li></ul>
+<div class="f">pH = pK<sub>a</sub> + log([A⁻]/[HA]) <span style="font-size:8.5pt">(Henderson–Hasselbalch)</span></div>
+</div>
+</div>
+
+<h3>④ pH를 재는 세 가지 방법 <span class="star">★★★</span></h3>
+<table>
+<tr><th></th><th>pH 미터</th><th>pH 시험지</th><th>붉은 양배추 지시약</th></tr>
+<tr><td class="h">원리</td><td>유리 전극의 <b>전위차</b>를 pH로 환산</td><td>지시약을 종이에 흡수시킨 것, <b>표준 색표</b>와 비교</td><td>색소 <b>안토시아닌</b>이 pH에 따라 변색</td></tr>
+<tr><td class="h">결과</td><td>숫자, <span class="k">가장 정밀</span></td><td>대략적인 pH</td><td>색으로 산성·중성·염기성 구분</td></tr>
+<tr><td class="h">주의</td><td>표준 완충 용액으로 <b>보정</b>, 시료마다 증류수로 <b>세척</b></td><td>–</td><td>열에 약함, 추출 조건에 따라 색이 다름</td></tr>
+</table>
+<div class="g21">
+<div>
+<div class="f">E = E° − 0.0592 · pH (25 ℃) → pH 1 변화당 59.16 mV</div>
+<ul><li><b>유리 막</b>: H⁺ 농도에 따라 막 전위가 달라짐 / <b>기준 전극</b>: 일정한 전위 유지</li>
+<li><span class="k">알칼리 오차</span>: 강염기 조건에서 실제보다 <span class="r">낮게</span> 읽힘</li></ul>
+<div class="f">HIn ⇌ H⁺ + In⁻ (산형과 염기형의 색이 다름)</div>
+<ul><li>지시약의 변색 범위 = <span class="k">pK<sub>a</sub> ± 1</span></li>
+<li><b>메틸 오렌지</b> 3.1~4.4 · <b>페놀프탈레인</b> 8.3~10.0</li></ul>
+</div>
+<div class="fig">{{fig:cabbage}}<div class="cap">붉은 양배추 지시약의 색 변화(대략적 경향)</div></div>
+</div>
+
+<h3>⑤ 시약 · 기구 <span class="star">★★</span></h3>
+<div class="g21">
+<table class="c">
+<tr><th>시약</th><th>화학식</th><th>분자량</th><th>mp (℃)</th><th>bp (℃)</th><th>밀도</th></tr>
+<tr><td class="h">염산 Hydrochloric acid</td><td>HCl</td><td>36.46</td><td>−114</td><td>−85</td><td>≈&nbsp;1.00</td></tr>
+<tr><td class="h">수산화소듐 Sodium hydroxide</td><td>NaOH</td><td>40.00</td><td>323</td><td>1388</td><td>2.13</td></tr>
+<tr><td class="h">암모니아수 Ammonia water</td><td>NH₄OH</td><td>35.05</td><td>–</td><td>–</td><td>≈&nbsp;1.00</td></tr>
+<tr><td class="h">아세트산 Acetic acid</td><td>CH₃COOH</td><td>60.05</td><td>16.6</td><td>118.1</td><td>1.049</td></tr>
+<tr><td class="h">구연산 Citric acid</td><td>C₆H₈O₇</td><td>192.12</td><td>153</td><td>분해</td><td>1.66</td></tr>
+<tr><td class="h">증류수 Distilled water</td><td>H₂O</td><td>18.02</td><td>0</td><td>100</td><td>1.00</td></tr>
+</table>
+<table>
+<tr><th>기구</th><th>용도</th></tr>
+<tr><td class="h">스탠드</td><td>pH 미터 전극을 고정</td></tr>
+<tr><td class="h">250 mL 비커</td><td>양배추 가열·추출, 시료 담기</td></tr>
+<tr><td class="h">증류수병</td><td>전극을 시료마다 헹굼</td></tr>
+<tr><td class="h">시험관 · 시험관대</td><td>시료 10 mL씩 담아 색 변화 관찰</td></tr>
+<tr><td class="h">스포이드 · 약수저</td><td>액체·고체 시료를 소량씩 취함</td></tr>
+<tr><td class="h">가열 교반기</td><td>양배추 색소 추출 (dial 4 이하)</td></tr>
+</table>
+</div>
+<p class="small"><b>시료 10개</b>: 0.1 M HCl · 식초 · 오렌지주스 · 사이다 · 증류수 · 수돗물 · 주방용 세제 · 합성세제 · NH₄OH · NaOH (염산·NaOH의 mp/bp는 순수 물질 값)</p>
+
+<h3>⑥ 실험 과정</h3>
+<p><span class="tag">1</span><b>양배추 지시약 제조</b></p>
+<div class="flow"><div class="s"><i>①</i>붉은 양배추 <b>25 g</b>을 잘게 썰어 250 mL 비커에</div><div class="s"><i>②</i>잠길 만큼 증류수 <b>50~100 mL</b></div><div class="s"><i>③</i>hot plate에서 <b>15분</b> 가열 (dial 4 이하)</div><div class="s"><i>④</i>식혀 즙만 따라내고 <b>20 mL</b>로 졸임 → 지시약</div></div>
+<p><span class="tag">2</span><b>pH 측정</b></p>
+<div class="flow"><div class="s"><i>①</i>시료 <b>10 mL</b>씩 시험관에 (산·염기는 후드)</div><div class="s"><i>②</i>pH 시험지로 측정</div><div class="s"><i>③</i>pH 미터로 측정</div><div class="s"><i>④</i>양배추즙 <b>2 mL</b> 넣고 흔들기</div><div class="s"><i>⑤</i>산성·염기성·중성 분류, 색 변화표 작성</div></div>
+<div class="card t"><h4>주의사항</h4><div class="g2"><ul>
+<li>사이다·주스를 <b>직접 맛보지 않는다</b></li>
+<li><b>암모니아수는 후드</b>에서, 호일로 비커 입구를 막고 측정</li></ul><ul>
+<li>염산·NaOH: 보안경·장갑, 닿으면 물로 씻고 알림</li>
+<li>hot plate dial 4 이하(색소는 열에 약함), pH 미터 전극은 깨지기 쉬움</li></ul></div></div>
+</section>
+
+<!-- ================= 실험 5 ================= -->
+<section class="exp e5 pb">
+<h2>실험 5. VSEPR 모델에 의한 분자의 3차원 구조 <small>7조</small></h2>
+<div class="goal"><b>목적</b> · 평면 그림인 루이스 구조로는 알 수 없는 분자의 <b>3차원 구조와 결합각</b>을 VSEPR 모형으로 예측하고 분자모델 키트로 확인한다. (VBT·MOT 이해의 기초)<br>
+<b>VSEPR</b> = <span class="k">Valence Shell Electron Pair Repulsion</span> theory (원자가 껍질 전자쌍 반발 이론) · 제안자: Gillespie, Nyholm</div>
+
+<h3>① 루이스 구조 그리기 <span class="star">★★★</span></h3>
+<div class="flow"><div class="s"><i>1. 골격 배치</i>중심 = <b>전기음성도가 작은</b> 원자</div><div class="s"><i>2. 원자가 전자 세기</i>CO₂: 4 + 6 × 2 = <b>16개</b></div><div class="s"><i>3. 옥텟 채우기</i>말단부터 채움 → C 주위 4개로 부족</div><div class="s"><i>4. 다중결합</i>비공유쌍을 결합으로 → <b>O=C=O</b></div></div>
+<div class="g2">
+<table>
+<tr><th>이온 · 옥텟 규칙의 예외</th><th>중심 원자 주위 전자</th></tr>
+<tr><td class="h">NH₄⁺ (이온)</td><td>5 + 1 × 4 − 1 = 8개 (양이온은 전하만큼 뺀다)</td></tr>
+<tr><td class="h">BF₃ (부족)</td><td>B 주위 6개</td></tr>
+<tr><td class="h">SF₆ (확장)</td><td>S 주위 12개</td></tr>
+</table>
+<div>
+<div class="f">형식전하 = 원자가 전자 − 비공유 전자 − ½ × 결합 전자</div>
+<p class="small"><b>공명</b>: SO₂는 루이스 구조를 두 가지로 그릴 수 있고, 실제 분자는 <b>두 구조의 평균</b> → 두 S–O 결합 <span class="k">길이가 같다</span>.</p>
+</div>
+</div>
+
+<h3>② VSEPR 모형 <span class="star">★★★</span></h3>
+<p><b>기본 가설</b>: 전자 영역은 서로 <span class="k">최대한 멀어진다</span> (풍선 비유: 풍선 = 전자 영역, 매듭 = 중심 원자)</p>
+<div class="f">입체수(Steric Number) = 결합한 원자 수 + 비공유 전자쌍 수 &nbsp;<span style="font-size:8.5pt">(단일·이중·삼중결합 모두 1개로 센다)</span></div>
+<table class="c">
+<tr><th>입체수</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><td class="h">전자 영역 배열</td><td>선형</td><td>삼각평면</td><td>사면체</td><td>삼각쌍뿔</td><td>팔면체</td></tr>
+<tr><td class="h">결합각</td><td>180°</td><td>120°</td><td>109.5°</td><td>90°, 120°</td><td>90°</td></tr>
+<tr><td class="h">혼성 (VBT)</td><td>sp</td><td>sp²</td><td>sp³</td><td>–</td><td>–</td></tr>
+</table>
+<div class="g2">
+<div>
+<p><b>전자 영역 기하 구조</b>(비공유 전자쌍 포함) vs <b>분자 기하 구조</b>(원자의 위치만) — 비공유 전자쌍이 없으면 같고, 있으면 달라진다.</p>
+<table class="c">
+<tr><th></th><th>CH₄</th><th>NH₃</th><th>H₂O</th></tr>
+<tr><td class="h">비공유 전자쌍</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td class="h">전자 영역 기하</td><td>사면체</td><td>사면체</td><td>사면체</td></tr>
+<tr><td class="h">분자 기하</td><td>사면체</td><td>삼각뿔</td><td>굽은형</td></tr>
+<tr><td class="h">결합각</td><td><b>109.5°</b></td><td><b>107°</b></td><td><b>104.5°</b></td></tr>
+</table>
+</div>
+<div>
+<div class="f">반발 크기: 비공유–비공유 &gt; 비공유–결합 &gt; 결합–결합</div>
+<ul><li>→ 비공유 전자쌍이 많을수록 <b>결합각이 줄어든다</b></li>
+<li><b>입체수 5</b>: 비공유 전자쌍은 <span class="k">적도 자리</span>부터 (90°로 만나는 이웃이 2개뿐이라 더 넉넉함)</li>
+<li><b>입체수 6</b>: 두 번째 비공유 전자쌍은 <span class="k">정반대 자리</span></li>
+<li>중심 원자가 2개(C₂H₆, C₂H₄)면 탄소 하나씩 따로 본다</li></ul>
+</div>
+</div>
+
+<div class="keep">
+<h3>③ 실험에서 만드는 분자 16개 <span class="star">★★★</span></h3>
+<div class="g2">
+<div><p><span class="tag">가</span><b>비공유 전자쌍이 없는 분자</b> — 전자 영역 기하 = 분자 기하</p>
+<table class="c v" style="font-size:8.4pt"><tr><th>입체수</th><th>유형</th><th>전자 영역 기하</th><th>분자 기하</th><th>모양</th><th>분자</th></tr><tr><td class="h" rowspan="1">2</td><td>AX₂</td><td>선형</td><td><b>선형</b></td><td>{{fig:AX2}}</td><td>BeCl₂</td></tr><tr><td class="h" rowspan="1">3</td><td>AX₃</td><td>삼각평면</td><td><b>삼각평면</b></td><td>{{fig:AX3}}</td><td>BF₃ · C₂H₄의 C</td></tr><tr><td class="h" rowspan="1">4</td><td>AX₄</td><td>사면체</td><td><b>사면체</b></td><td>{{fig:AX4}}</td><td>CH₄ · NH₄⁺ · C₂H₆의 C</td></tr><tr><td class="h" rowspan="1">5</td><td>AX₅</td><td>삼각쌍뿔</td><td><b>삼각쌍뿔</b></td><td>{{fig:AX5}}</td><td>PCl₅</td></tr><tr><td class="h" rowspan="1">6</td><td>AX₆</td><td>팔면체</td><td><b>팔면체</b></td><td>{{fig:AX6}}</td><td>SF₆</td></tr></table>
+<div class="card t small"><b>A</b> = 중심 원자 · <b>X</b> = 결합한 원자 · <b>E</b> = 비공유 전자쌍(그림의 파란 구름)<br>
+· <b>C₂H₆</b>: C마다 AX₄ → C마다 사면체 &nbsp;· <b>C₂H₄</b>: C마다 AX₃ → 분자 전체가 평면<br>
+· 입체수 5의 비공유 전자쌍은 모두 <b>적도 자리</b>(그림에서 위·아래가 축 자리)<br>
+· 분자 16개 = 왼쪽 8개(BeCl₂, BF₃, CH₄, NH₄⁺, PCl₅, SF₆, C₂H₆, C₂H₄) + 오른쪽 8개</div></div>
+<div><p><span class="tag">나</span><b>비공유 전자쌍이 있는 분자</b> — 전자 영역 기하 → 분자 기하</p>
+<table class="c v" style="font-size:8.4pt"><tr><th>입체수</th><th>유형</th><th>전자 영역 기하</th><th>분자 기하</th><th>모양</th><th>분자</th></tr><tr><td class="h" rowspan="1">3</td><td>AX₂E</td><td>삼각평면</td><td><b>굽은형</b></td><td>{{fig:AX2E}}</td><td>SO₂</td></tr><tr><td class="h" rowspan="2">4</td><td>AX₃E</td><td>사면체</td><td><b>삼각뿔</b></td><td>{{fig:AX3E}}</td><td>NH₃</td></tr><tr><td>AX₂E₂</td><td>사면체</td><td><b>굽은형</b></td><td>{{fig:AX2E2}}</td><td>H₂O</td></tr><tr><td class="h" rowspan="3">5</td><td>AX₄E</td><td>삼각쌍뿔</td><td><b>시소형</b></td><td>{{fig:AX4E}}</td><td>SF₄</td></tr><tr><td>AX₃E₂</td><td>삼각쌍뿔</td><td><b>T자형</b></td><td>{{fig:AX3E2}}</td><td>ClF₃</td></tr><tr><td>AX₂E₃</td><td>삼각쌍뿔</td><td><b>선형</b></td><td>{{fig:AX2E3}}</td><td>I₃⁻</td></tr><tr><td class="h" rowspan="2">6</td><td>AX₅E</td><td>팔면체</td><td><b>사각뿔</b></td><td>{{fig:AX5E}}</td><td>BrF₅</td></tr><tr><td>AX₄E₂</td><td>팔면체</td><td><b>사각평면</b></td><td>{{fig:AX4E2}}</td><td>XeF₄</td></tr></table></div>
+</div>
+
+</div>
+
+<h3>④ VBT와 MOT <span class="star">★★</span></h3>
+<div class="g2">
+<div class="card"><h4>원자가 결합 이론 (VBT)</h4>
+<ul><li><span class="k">혼성 오비탈의 수 = 입체수</span></li>
+<li><b>sp</b>(입체수 2, 180°) BeCl₂ · <b>sp²</b>(3, 120°) BF₃, C₂H₄의 C · <b>sp³</b>(4, 109.5°) CH₄, NH₃, H₂O</li>
+<li>에틸렌의 이중결합 = <b>σ결합</b>(sp² 혼성 오비탈끼리 정면으로 겹침) + <b>π결합</b>(남은 p 오비탈이 위아래로 나란히 겹침)</li>
+<li>π결합이 C=C 축 <span class="k">회전을 막음</span> → 원자 6개가 모두 한 평면</li>
+<li>VSEPR = 모양을 <b>예측</b>, VBT = 그 모양으로 결합이 만들어지는 방법을 <b>설명</b></li></ul></div>
+<div class="card"><h4>분자 오비탈 이론 (MOT)</h4>
+<ul><li>루이스 구조에서는 공명구조 2개로 나타내던 SO₂ → MOT에서는 <b>π전자가 O–S–O 전체에 퍼진</b> 분자 오비탈에 존재(비편재화)</li>
+<li>그래서 두 S–O 결합의 길이가 같다</li></ul>
+<h4 style="margin-top:2mm">기구</h4>
+<ul><li><b>분자모델 키트</b> 1세트: 공 = 원자, <b>구멍 수 = 만들 수 있는 결합 수</b>, 색은 키트마다 다름 · <b>주기율표</b></li></ul></div>
+</div>
+
+<h3>⑤ 실험 과정</h3>
+<div class="flow"><div class="s"><i>1. 공 선택</i>색 구분표 확인, 중심 원자는 <b>입체수만큼 구멍</b>이 있는 공</div><div class="s"><i>2. 결합 연결</i>결합한 원자 수만큼 막대, 다중결합은 <b>휘는 막대</b> 여러 개</div><div class="s"><i>3. 비공유 전자쌍 표시</i>빈 막대 또는 스티커</div><div class="s"><i>4. 관찰·비교·기록</i>여러 방향에서 관찰, 예측과 비교, 사진 → 16개 반복</div></div>
+<div class="card t"><h4>주의사항 · 키트의 한계</h4><ul>
+<li>키트는 구멍 각도가 고정 → <span class="k">실제 H₂O 104.5° ≠ 키트 109.5°</span> (결합각이 줄어드는 정도는 표현하기 어렵다)</li>
+<li>막대를 억지로 꽂거나 구부리지 않기 · 실험 후 부품 개수 확인 · 비공유 전자쌍 표시 방법을 미리 정하기</li>
+<li>기록표 항목: 분자식 · Lewis 구조 · 3차원 구조 예측 · 모델링</li></ul></div>
+</section>
+</body></html>
