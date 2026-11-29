@@ -242,3 +242,57 @@ def render(name):
     if name in SH:
         return shape(*SH[name])
     return FIGS[name]()
+
+
+# ---------- 과제: 탄소 동소체 ----------
+def _hex(cx, cy, r):
+    return ' '.join(f'{cx+r*math.cos(math.radians(60*i+30)):.1f},{cy+r*math.sin(math.radians(60*i+30)):.1f}' for i in range(6))
+
+
+def allotropes():
+    b = ''
+    W = 76
+    names = ['그래핀', '다이아몬드', '풀러렌 C₆₀', '흑연', '탄소나노튜브']
+    subs = ['1층 벌집 격자', '정사면체 3차원', '오각형+육각형 구', '층이 겹겹이', '그래핀을 원통으로']
+    for i in range(5):
+        b += text(W * i + W / 2, 70, names[i], 9, weight=800) + text(W * i + W / 2, 81, subs[i], 7.5, '#6b7280')
+    st = 'fill="none" stroke="#374151" stroke-width="1.1"'
+    # 그래핀
+    r = 8
+    for row in range(3):
+        for col in range(3):
+            cx = 18 + col * r * 1.732 + (r * .866 if row % 2 else 0)
+            b += f'<polygon points="{_hex(cx, 14 + row * r * 1.5, r)}" {st}/>'
+    # 다이아몬드
+    ox = W + W / 2
+    pts = [(ox, 28), (ox, 8), (ox - 20, 40), (ox + 20, 40), (ox + 4, 50)]
+    for x, y in pts[1:]:
+        b += f'<line x1="{ox}" y1="28" x2="{x}" y2="{y}" stroke="#374151" stroke-width="1.6"/>'
+    for x, y in pts:
+        b += f'<circle cx="{x}" cy="{y}" r="4.2" fill="#374151"/>'
+    # 풀러렌
+    ox = 2 * W + W / 2
+    b += f'<circle cx="{ox}" cy="30" r="24" fill="#f1f5f9" stroke="#374151" stroke-width="1.2"/>'
+    b += f'<polygon points="{" ".join(f"{ox+8*math.cos(math.radians(72*k-90)):.1f},{30+8*math.sin(math.radians(72*k-90)):.1f}" for k in range(5))}" fill="#374151"/>'
+    for k in range(5):
+        a = math.radians(72 * k - 90)
+        b += f'<line x1="{ox+8*math.cos(a):.1f}" y1="{30+8*math.sin(a):.1f}" x2="{ox+24*math.cos(a):.1f}" y2="{30+24*math.sin(a):.1f}" stroke="#374151" stroke-width="1"/>'
+    # 흑연
+    ox = 3 * W + 10
+    for k in range(3):
+        y = 12 + k * 18
+        b += f'<polygon points="{ox},{y+8} {ox+16},{y} {ox+58},{y} {ox+42},{y+8}" fill="#e2e8f0" stroke="#374151" stroke-width="1"/>'
+        if k < 2:
+            b += f'<line x1="{ox+29}" y1="{y+9}" x2="{ox+29}" y2="{y+17}" stroke="#dc2626" stroke-width=".8" stroke-dasharray="2 1.5"/>'
+    b += text(ox + 62, 34, '약한 힘', 6.5, '#dc2626', 'start')
+    # CNT
+    ox = 4 * W + 10
+    b += f'<rect x="{ox+6}" y="14" width="46" height="32" fill="#f1f5f9"/>'
+    b += f'<ellipse cx="{ox+6}" cy="30" rx="6" ry="16" fill="#e2e8f0" stroke="#374151"/><ellipse cx="{ox+52}" cy="30" rx="6" ry="16" fill="#fff" stroke="#374151"/>'
+    b += f'<path d="M{ox+6},14 H{ox+52} M{ox+6},46 H{ox+52}" stroke="#374151" fill="none"/>'
+    for k in range(4):
+        b += f'<polygon points="{_hex(ox+18+k*9, 26 + (7 if k%2 else 0), 5)}" fill="none" stroke="#374151" stroke-width=".7"/>'
+    return svg(W * 5, 86, b)
+
+
+FIGS['allotropes'] = allotropes
