@@ -1,4 +1,4 @@
-"""summary.html / questions.html -> PDF.
+"""summary / questions / hw_all / hw_summary / hw_questions .html -> PDF.
 
 사용법: python3 build.py <Pretendard woff2 폴더> <출력 폴더>
 (폰트: npm i pretendard → node_modules/pretendard/dist/web/static/woff2)
@@ -34,7 +34,9 @@ EQ = ('<svg class="eq" viewBox="0 0 20 12"><path d="M1,4 H18 L13.5,.8 M19,8 H2 L
       'stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 jobs = []
-for name, pdf in (('summary', '예비보고서 발표 요약본.pdf'), ('questions', '예비보고서 발표 예상문제.pdf')):
+DOCS = (('summary', '예비보고서 발표 요약본.pdf'), ('questions', '예비보고서 발표 예상문제.pdf'),
+        ('hw_all', '실험1~5 과제 모음.pdf'), ('hw_summary', '과제 요약본.pdf'), ('hw_questions', '과제 예상문제.pdf'))
+for name, pdf in DOCS:
     html = (here / f'{name}.html').read_text().replace('{{css}}', css)
     html = re.sub(r'\{\{fig:(\w+)\}\}', lambda m: figs.render(m.group(1)), html)
     html = html.replace('⇌', EQ)
