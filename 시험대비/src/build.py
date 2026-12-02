@@ -1,4 +1,4 @@
-"""summary / questions / hw_all / hw_summary / hw_questions .html -> PDF.
+"""summary / hw_all / hw_summary / hw_questions .html, questions.txt(객관식, mcq.py) -> PDF.
 
 사용법: python3 build.py <Pretendard woff2 폴더> <출력 폴더>
 (폰트: npm i pretendard → node_modules/pretendard/dist/web/static/woff2)
@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 import figs
+import mcq
 
 here = Path(__file__).parent
 fontdir, out = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve()
@@ -37,7 +38,8 @@ jobs = []
 DOCS = (('summary', '예비보고서 발표 요약본.pdf'), ('questions', '예비보고서 발표 예상문제.pdf'),
         ('hw_all', '실험1~5 과제 모음.pdf'), ('hw_summary', '과제 요약본.pdf'), ('hw_questions', '과제 예상문제.pdf'))
 for name, pdf in DOCS:
-    html = (here / f'{name}.html').read_text().replace('{{css}}', css)
+    src = mcq.render(here / 'questions.txt') if name == 'questions' else (here / f'{name}.html').read_text()
+    html = src.replace('{{css}}', css)
     html = re.sub(r'\{\{fig:(\w+)\}\}', lambda m: figs.render(m.group(1)), html)
     html = html.replace('⇌', EQ)
     tmp = out / f'_{name}.html'
