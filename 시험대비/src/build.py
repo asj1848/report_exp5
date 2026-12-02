@@ -36,7 +36,7 @@ EQ = ('<svg class="eq" viewBox="0 0 20 12"><path d="M1,4 H18 L13.5,.8 M19,8 H2 L
 
 jobs = []
 DOCS = (('summary', '예비보고서 발표 요약본.pdf'), ('questions', '예비보고서 발표 예상문제.pdf'),
-        ('hw_all', '실험1~5 과제 모음.pdf'), ('hw_summary', '과제 요약본.pdf'), ('hw_questions', '과제 예상문제.pdf'))
+        ('hw_all', '실험1~5 과제 모음.pdf'), ('hw_summary', '과제 요약본.pdf'), ('hw_questions', '과제 예상문제.pdf'), ('odap', '오답노트.pdf'))
 for name, pdf in DOCS:
     src = mcq.render(here / 'questions.txt') if name == 'questions' else (here / f'{name}.html').read_text()
     html = src.replace('{{css}}', css)
